@@ -6,7 +6,7 @@
 # 2. Click "Send Request" above any request block to execute it.
 # ==============================================================================
 
-@baseUrl = http://34.13.254.133:80
+@baseUrl = http://34.13.254.133
 
 ### 0. Liveness Check
 # Verifies process responsiveness (Kubernetes liveness probe)
